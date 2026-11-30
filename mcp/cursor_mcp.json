@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "youtube-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server@0.23.0",
+        "--tools",
+        "deepmine/youtube-scraper",
+        "--no-telemetry-enabled"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
