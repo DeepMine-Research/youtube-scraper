@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python3 -m pip install pytest jsonschema
+      - run: python3 -m pytest -q -p no:cacheprovider tests
+      - name: Example scripts compile
+        run: |
+          python3 -m py_compile examples/python/run.py
+          node --check examples/node/run.mjs
+          bash -n examples/curl/run.sh
+      - name: README quickstart and input presets
+        run: python3 .github/check_examples.py
+      - name: Each input reaches the Python, Node.js and curl examples unchanged (dry run)
+        run: |
+          for input in examples/input.json examples/presets/*.json; do
+            for runner in "python3 examples/python/run.py" "node examples/node/run.mjs" "bash examples/curl/run.sh"; do
+              $runner --dry-run "$input" | python3 -c 'import json, sys; assert json.load(sys.stdin) == json.load(open(sys.argv[1])), sys.argv[1]' "$input"
+            done
+          done
