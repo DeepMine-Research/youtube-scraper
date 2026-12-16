@@ -2,7 +2,22 @@
 
 Fetch YouTube videos, Shorts, live streams, and channel metadata through the hosted Actor. The Python, Node.js, curl, n8n, and MCP examples call [`deepmine/youtube-scraper`](https://apify.com/deepmine/youtube-scraper) on Apify.
 
-**GitHub topics:** `youtube-scraper` `youtube-api` `youtube-transcript` `youtube-shorts` `mcp-server` `n8n-workflow` `apify-actor` `ai-agents`
+**GitHub topics:** `apify` `apify-actor` `web-scraping` `youtube-scraper` `youtube-api` `youtube-data` `youtube-transcript` `youtube-shorts` `ai-agents` `mcp` `n8n`
+
+<!-- price-sync: actor=deepmine/youtube-scraper -->
+> **All-in price, checked December 15, 2026:** [YouTube Scraper](https://apify.com/deepmine/youtube-scraper) costs $0.25 on Free and $0.19 on Business per 1,000 videos, native subtitles included, with no start fee.
+>
+> For comparison, `streamers/youtube-scraper` lists $4.00 on Free and $2.40 on Business per 1,000 results.
+>
+> **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
+
+Try it with your `APIFY_TOKEN` set. The run stops at $0.05:
+
+```bash
+curl -s -X POST "https://api.apify.com/v2/acts/deepmine~youtube-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"searchQueries":["sourdough starter tutorial"],"maxResults":10}'
+```
 
 ## How it works
 
