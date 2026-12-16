@@ -88,7 +88,7 @@ USD per 1,000 results or events, checked against [Apify pricing](https://apify.c
 
 | Event | FREE | BRONZE | SILVER | GOLD |
 | --- | ---: | ---: | ---: | ---: |
-| Base (videos) | $1.99 | $1.49 | $1.29 | $1.19 |
+| Base (videos) | $0.25 | $0.25 | $0.22 | $0.19 |
 
 The video event covers a regular video, Short, or live stream. Requested subtitles are included when available. See the Store page for current rates.
 
@@ -124,7 +124,7 @@ Put terms in `searchQueries`, or put channel URLs in `startUrls` as objects with
 
 ### How much do 5,000 videos cost?
 
-The video events cost $7.45 on BRONZE or $5.95 on GOLD. Requested subtitles are included when available.
+The video events cost $1.25 on BRONZE or $0.95 on GOLD. Requested subtitles are included when available.
 
 ## Local checks
 
