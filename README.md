@@ -99,7 +99,7 @@ See the [Actor page](https://apify.com/deepmine/youtube-scraper) for more fields
 
 ## Pricing
 
-USD per 1,000 results or events, checked against [Apify pricing](https://apify.com/deepmine/youtube-scraper/pricing) on November 30, 2026 (UTC). The table uses the API's tier names. Your Apify account tier determines the rate.
+USD per 1,000 results or events, checked against [Apify pricing](https://apify.com/deepmine/youtube-scraper/pricing) on December 15, 2026 (UTC). The table uses the API's tier names. Your Apify account tier determines the rate.
 
 | Event | FREE | BRONZE | SILVER | GOLD |
 | --- | ---: | ---: | ---: | ---: |
